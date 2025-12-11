@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Large Model Files
+*.pt
+
+# Video Files
+*.mp4
